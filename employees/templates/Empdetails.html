@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  {% if employee %}
+    <h2>{{ employee.name }}</h2>
+    <p>Department: {{ employee.position }}</p>
+    <p>Salary: {{ employee.salary }}</p>
+  {% else %}
+    <p>Employee not found</p>
+  {% endif %}
+{% endblock %}

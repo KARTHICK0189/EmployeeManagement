@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Employee List</h1>
+    <ul>
+        
+        {% for employee in employ %}
+            <a href="/employees/{{ employee.id }}/">{{ employee.name }}</a><br>
+        {% endfor %}
+    </ul>
+{% endblock %}
